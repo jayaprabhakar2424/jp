@@ -1,0 +1,2 @@
+[   17968ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://adactinhotelapp.com/:0
+[   19707ms] [ERROR] Mixed Content: The page at 'https://adactinhotelapp.com/SearchHotel.php' was loaded over HTTPS, but requested an insecure frame 'http://www.adactinhotelapp.com/img-horizontal-carousel/index.html'. This request has been blocked; the content must be served over HTTPS. @ https://adactinhotelapp.com/SearchHotel.php:42
